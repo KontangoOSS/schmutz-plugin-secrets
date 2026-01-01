@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "provider": "vaultwarden",
+  "action": "fetch",
+  "requested": ["DB_PASSWORD", "API_KEY", "S3_SECRET_KEY"],
+  "found": 3,
+  "missing": 0,
+  "output_file": ".secrets.env",
+  "output_contents": "# secrets-plugin v1.0.0 — 2026-03-23T14:00:00Z\nDB_PASSWORD=s3cur3Pa$$w0rd\nAPI_KEY=ak_live_7c9e6679742540de944be07fc1f90ae7\nS3_SECRET_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+  "metadata": {
+    "secrets_found": 3,
+    "secrets_missing": 0,
+    "secrets_file": ".secrets.env"
+  }
+}

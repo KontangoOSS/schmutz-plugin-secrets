@@ -1,0 +1,18 @@
+{
+  "status": "error",
+  "provider": "phase",
+  "action": "fetch",
+  "requested": ["DB_PASSWORD", "JWT_SECRET", "NONEXISTENT_KEY"],
+  "found": 2,
+  "missing": 1,
+  "missing_keys": ["NONEXISTENT_KEY"],
+  "output_file": ".secrets.env",
+  "output_contents": "# secrets-plugin v1.0.0 — 2026-03-23T14:00:00Z\nDB_PASSWORD=s3cur3Pa$$w0rd\nJWT_SECRET=a8f2e1c94b3d7f6e0a1b2c3d4e5f6a7b8c9d0e1f",
+  "error": "Missing 1 required secret(s)",
+  "exit_code": 1,
+  "metadata": {
+    "secrets_found": 2,
+    "secrets_missing": 1,
+    "secrets_file": ".secrets.env"
+  }
+}

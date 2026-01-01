@@ -1,0 +1,15 @@
+.git
+.gitignore
+.dockerignore
+.woodpecker
+.woodpecker.yml
+ci/
+docs.md
+*.md
+plugin.json
+test.sh
+check.sh
+mocks/
+.env
+.secrets.env
+output.json

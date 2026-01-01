@@ -1,0 +1,9 @@
+{
+  "action": "fetch",
+  "provider": "env",
+  "private_key": "unused",
+  "objects": "CI_COMMIT_SHA,CI_REPO_NAME,CI_COMMIT_BRANCH",
+  "output_file": ".secrets.env",
+  "fail_on_missing": false,
+  "debug": false
+}

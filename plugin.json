@@ -1,0 +1,97 @@
+{
+  "name": "secrets",
+  "version": "1.0.0",
+  "description": "Declarative secret retrieval from multiple backends. Request secrets by name, authenticate with a private key, get standard key=value pairs.",
+  "author": "konoss",
+  "repo": "https://ghcr.io/kontangooss/schmutz-plugin-secrets",
+  "image": "ghcr.io/kontangooss/schmutz-plugin-secrets",
+  "settings": {
+    "required": {
+      "action": {
+        "type": "string",
+        "description": "The action to perform: fetch, list, validate"
+      },
+      "provider": {
+        "type": "string",
+        "description": "Secret backend: phase, vaultwarden, env"
+      },
+      "private_key": {
+        "type": "string",
+        "secret": true,
+        "description": "Authentication key/token for the provider"
+      },
+      "objects": {
+        "type": "string",
+        "description": "Comma-separated list of secret keys to retrieve"
+      }
+    },
+    "optional": {
+      "provider_url": {
+        "type": "string",
+        "description": "Provider API URL (required for vaultwarden and bao)"
+      },
+      "namespace": {
+        "type": "string",
+        "description": "Namespace (bao/OpenBao Enterprise) — required when secrets live in a non-root namespace, e.g. kontango"
+      },
+      "app": {
+        "type": "string",
+        "description": "App name (phase) or collection name (vaultwarden)"
+      },
+      "env": {
+        "type": "string",
+        "default": "Production",
+        "description": "Environment name (phase)"
+      },
+      "path": {
+        "type": "string",
+        "default": "/",
+        "description": "Secret path prefix (phase)"
+      },
+      "bw_email": {
+        "type": "string",
+        "default": "admin@example.com",
+        "description": "Vault login email (vaultwarden)"
+      },
+      "output_file": {
+        "type": "string",
+        "default": ".secrets.env",
+        "description": "Output file path for fetched secrets"
+      },
+      "format": {
+        "type": "string",
+        "default": "env",
+        "description": "Output format: env"
+      },
+      "fail_on_missing": {
+        "type": "boolean",
+        "default": true,
+        "description": "Fail the step if any requested secret is not found"
+      },
+      "skip_verify": {
+        "type": "boolean",
+        "default": false,
+        "description": "Skip TLS certificate verification"
+      },
+      "debug": {
+        "type": "boolean",
+        "default": false,
+        "description": "Enable debug logging"
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "fetch",
+      "description": "Retrieve requested secrets and write to output file as key=value pairs"
+    },
+    {
+      "name": "list",
+      "description": "List available secret keys from the provider (keys only, no values)"
+    },
+    {
+      "name": "validate",
+      "description": "Check that all requested secrets exist without writing them"
+    }
+  ]
+}

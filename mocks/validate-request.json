@@ -1,0 +1,10 @@
+{
+  "action": "validate",
+  "provider": "phase",
+  "private_key": "pss_user:v1:EXAMPLE_TOKEN_REPLACE_ME",
+  "objects": "DB_PASSWORD,JWT_SECRET,ADMIN_PASSWORD",
+  "provider_url": "https://console.phase.dev",
+  "app": "master",
+  "env": "Production",
+  "path": "/ticketarr/"
+}

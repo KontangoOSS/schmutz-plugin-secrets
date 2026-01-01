@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "provider": "phase",
+  "action": "validate",
+  "requested": ["DB_PASSWORD", "JWT_SECRET", "ADMIN_PASSWORD"],
+  "results": {
+    "DB_PASSWORD": "pass",
+    "JWT_SECRET": "pass",
+    "ADMIN_PASSWORD": "pass"
+  },
+  "pass": 3,
+  "fail": 0,
+  "exit_code": 0,
+  "metadata": {
+    "validate_pass": 3,
+    "validate_fail": 0
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "action": "fetch",
+  "provider": "vaultwarden",
+  "private_key": "MasterP@ssword123!",
+  "objects": "DB_PASSWORD,API_KEY,S3_SECRET_KEY",
+  "provider_url": "http://vaultwarden.example.com:8080",
+  "app": "apps/ticketarr",
+  "bw_email": "admin@example.com",
+  "output_file": ".secrets.env",
+  "fail_on_missing": true,
+  "debug": false
+}
